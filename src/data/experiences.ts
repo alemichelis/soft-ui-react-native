@@ -1,0 +1,90 @@
+import {Experience} from './types';
+import {unsplash} from './images';
+
+export const EXPERIENCES: Experience[] = [
+  {
+    id: 'globo-capadocia',
+    destinationId: 'estambul',
+    title: 'Vuelo en globo al amanecer',
+    location: 'Capadocia, Turquía',
+    image: unsplash('photo-1530789253388-582c481c54b0', 400),
+    duration: '3 h',
+    rating: 4.9,
+    price: 230,
+  },
+  {
+    id: 'trekking-base-torres',
+    destinationId: 'torres-del-paine',
+    title: 'Trekking al mirador Base Torres',
+    location: 'Torres del Paine, Chile',
+    image: unsplash('photo-1551632811-561732d1e306', 400),
+    duration: '9 h',
+    rating: 4.8,
+    price: 95,
+  },
+  {
+    id: 'vernazza-atardecer',
+    destinationId: 'cinque-terre',
+    title: 'Atardecer y cena en Vernazza',
+    location: 'Cinque Terre, Italia',
+    image: unsplash('photo-1499678329028-101435549a4e', 400),
+    duration: '3 h',
+    rating: 4.9,
+    price: 85,
+  },
+  {
+    id: 'buceo-amed',
+    destinationId: 'bali',
+    title: 'Buceo entre corales en Amed',
+    location: 'Bali, Indonesia',
+    image: unsplash('photo-1544551763-46a013bb70d5', 400),
+    duration: '4 h',
+    rating: 4.8,
+    price: 120,
+  },
+  {
+    id: 'cata-vinos',
+    destinationId: 'buenos-aires',
+    title: 'Cata de vinos argentinos',
+    location: 'Buenos Aires, Argentina',
+    image: unsplash('photo-1506377247377-2a5b3b417ebb', 400),
+    duration: '2 h',
+    rating: 4.7,
+    price: 65,
+  },
+  {
+    id: 'cena-palermo',
+    destinationId: 'buenos-aires',
+    title: 'Cena de pasos en Palermo',
+    location: 'Buenos Aires, Argentina',
+    image: unsplash('photo-1414235077428-338989a2e8c0', 400),
+    duration: '3 h',
+    rating: 4.8,
+    price: 110,
+  },
+  {
+    id: 'bote-braies',
+    destinationId: 'dolomitas',
+    title: 'Paseo en bote por el lago di Braies',
+    location: 'Dolomitas, Italia',
+    image: unsplash('photo-1476514525535-07fb3b4ae5f1', 400),
+    duration: '1 h',
+    rating: 4.6,
+    price: 40,
+  },
+  {
+    id: 'ilha-grande',
+    destinationId: 'rio-de-janeiro',
+    title: 'Día de playa en Ilha Grande',
+    location: 'Río de Janeiro, Brasil',
+    image: unsplash('photo-1519046904884-53103b34b206', 400),
+    duration: '10 h',
+    rating: 4.7,
+    price: 75,
+  },
+];
+
+export const getExperiencesFor = (destinationId: string) =>
+  EXPERIENCES.filter(
+    (experience) => experience.destinationId === destinationId,
+  );

@@ -1,16 +1,16 @@
 {
   "expo": {
-    "name": "rn-soft-ui-kit-free",
-    "slug": "rn-soft-ui-kit-free",
-    "description": "React Native - Soft UI Kit - Free",
-    "primaryColor": "#CB0C9F",
+    "name": "Travesía",
+    "slug": "travesia",
+    "description": "Descubrí destinos, experiencias y guías para planear tu próximo viaje.",
+    "primaryColor": "#0E6E6E",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "splash": {
       "image": "./assets/splash.png",
-      "resizeMode": "cover",
-      "backgroundColor": "#CB0C9F"
+      "resizeMode": "contain",
+      "backgroundColor": "#0E6E6E"
     },
     "updates": {
       "fallbackToCacheTimeout": 0
@@ -24,11 +24,14 @@
     "android": {
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#CB0C9F"
+        "backgroundColor": "#0E6E6E"
       }
     },
     "web": {
-      "favicon": "./assets/favicon.png"
+      "favicon": "./assets/favicon.png",
+      "name": "Travesía",
+      "themeColor": "#0E6E6E",
+      "backgroundColor": "#F6F7F9"
     }
   }
 }
